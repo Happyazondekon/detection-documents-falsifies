@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+streamlit
+numpy
+pandas
+matplotlib
+opencv-python-headless
+scikit-image
+scikit-learn==1.6.1
+joblib
+gdown
